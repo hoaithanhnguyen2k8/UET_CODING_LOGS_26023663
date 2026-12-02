@@ -1,0 +1,20 @@
+[
+  {
+    "run": 1,
+    "start": "2026-12-02T22:45:34.534",
+    "duration_s": 0.042,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 2,
+    "start": "2026-12-02T22:45:35.667",
+    "duration_s": 0.038,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]
